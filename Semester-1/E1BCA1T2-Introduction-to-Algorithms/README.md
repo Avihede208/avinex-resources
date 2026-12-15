@@ -12,7 +12,7 @@ AVINEX Digital Library.
 - Previous Year Question Papers
 - Notes
 - Important Questions
-- Unit-wise Materials
+- Latest Updates
 
 ## Student Access
 
