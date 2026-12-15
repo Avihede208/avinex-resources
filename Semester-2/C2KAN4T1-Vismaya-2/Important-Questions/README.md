@@ -1,0 +1,24 @@
+# Vismaya - 2 - Important Questions
+
+Course Code: C2KAN4T1
+
+Semester: 2
+
+## Important Questions
+
+Exam preparation questions will be organised here.
+
+## Question Categories
+
+- 2-Mark Questions
+- 5-Mark Questions
+- 10-Mark Questions
+- Unit-wise Important Questions
+
+## Student Access
+
+Students can view and download available question banks.
+
+---
+
+AVINEX — Beyond Traditional Learning.
